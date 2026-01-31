@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vexa.com</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-container">
+        <img src="images/3fb1615a-2012-4a01-b9a4-c10f2d4010b8-removebg-preview.png" alt="Vexa Logo" class="logo" />
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-link">
+          <i class="fa-solid fa-house"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+        <a href="#" class="nav-link">
+          <i class="fa-brands fa-discord"></i>
+        </a>
+      </nav>
+
+      <div class="profile-container">
+        <a href="#" class="profile">
+          <i class="fa-regular fa-circle-user"></i>
+        </a>
+        <span class="username" id="username">User</span>
+        <i
+          class="fa-solid fa-pencil rename-icon"
+          id="rename-icon"
+          title="Rename"
+        ></i>
+      </div>
+    </aside>
+
+    <!-- Top Search Bar -->
+    <div class="top-search-bar">
+      <div class="search-container">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search for people"
+          class="search-input"
+        />
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+
+    <!-- Right Sidebar - Messages/Contacts -->
+    <aside class="sidebar-right">
+      <div class="messages-header">
+        <h3>Messages</h3>
+      </div>
+      <nav class="sidebar-nav-right" id="contacts-list">
+        <!-- Contacts will be added here dynamically -->
+      </nav>
+    </aside>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window hidden">
+      <div class="chat-header">
+        <div class="chat-user-info">
+          <i class="fa-regular fa-circle-user chat-avatar"></i>
+          <span class="chat-username" id="chat-username">User</span>
+        </div>
+        <button id="close-chat" class="close-chat-btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="chat-messages" id="chat-messages"></div>
+      <div class="chat-input-area">
+        <input
+          type="text"
+          id="chat-input"
+          placeholder="Type a message..."
+          class="chat-input"
+        />
+        <button id="send-message-btn" class="send-btn">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div id="profile-modal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close-btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-profile">
+          <i class="fa-regular fa-circle-user modal-avatar"></i>
+          <h2 id="modal-username"></h2>
+          <button id="message-btn" class="message-btn">
+            <i class="fa-solid fa-comment"></i> Message
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="rename-input-container">
+      <input
+        type="text"
+        id="new-username-input"
+        placeholder="New username (5-24 chars)"
+      />
+      <button id="submit-rename">OK</button>
+      <button id="cancel-rename">Cancel</button>
+      <p id="error-message" style="color: red; display: none"></p>
+    </div>
+
+    <main class="main-content">
+      <!-- Your main content here -->
+      <div class="post">Post content</div>
+    </main>
+  </body>
+
+  <script src="script.js"></script>
+  <script
+    src="https://kit.fontawesome.com/32a427144a.js"
+    crossorigin="anonymous"
+  ></script>
+</html>
